@@ -1,0 +1,90 @@
+# ╔══════════════════════════════════════════════════════════════════════════════╗
+# ║                             RexFastBreeder                                    ║
+# ║                    Custom animal breeding cooldown                            ║
+# ║                          by RexSystems.cc                                     ║
+# ╚══════════════════════════════════════════════════════════════════════════════╝
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# COLOR FORMAT SUPPORT (command messages):
+# - Legacy: &a, &b, &c, &l, &o, etc.
+# - Hex #1: &#a96eee (ampersand + hex)
+# - Hex #2: #a96eee (plain hex)
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# General Messages
+messages:
+  prefix: "&7[&#f75634RexFastBreeder&7] "
+  no-permission: "%prefix%&cYou don't have permission to use this command."
+  reload-success: "%prefix%&aConfiguration reloaded successfully!"
+  command-not-found: "%prefix%&cUnknown subcommand. Use /rexfastbreeder help"
+  player-only: "%prefix%&cThis command can only be used by players!"
+
+# ═══════════════════════════════════════════════════════════════════════════════
+#                            BREEDING SETTINGS
+# ═══════════════════════════════════════════════════════════════════════════════
+
+settings:
+  # Master switch - set to false to disable the plugin's breeding changes
+  enabled: true
+
+  # Cooldown after two animals breed, in seconds.
+  # Vanilla Minecraft uses 300 seconds (5 minutes).
+  # Set to 0 for no cooldown (breed again immediately).
+  cooldown-seconds: 0
+
+  # If true, only change cooldown when a player caused the breeding (fed the animals).
+  # If false, also applies to natural / automatic breeding.
+  player-caused-only: false
+
+  # If true, the player who caused the breed must have the permission below.
+  # Useful if you want VIP / donor faster breeding.
+  require-permission: false
+  permission: "rexfastbreeder.fastbreed"
+
+# ═══════════════════════════════════════════════════════════════════════════════
+#                              WORLD FILTER
+# ═══════════════════════════════════════════════════════════════════════════════
+
+worlds:
+  # all       = every world
+  # whitelist = only worlds in the list
+  # blacklist = every world except those in the list
+  mode: all
+  list:
+    - world
+    # - world_nether
+    # - world_the_end
+
+# ═══════════════════════════════════════════════════════════════════════════════
+#                             ANIMAL FILTER
+# ═══════════════════════════════════════════════════════════════════════════════
+
+animals:
+  # all       = every breedable animal
+  # whitelist = only entity types in the list
+  # blacklist = every animal except those in the list
+  mode: all
+  list:
+    - COW
+    - SHEEP
+    - PIG
+    - CHICKEN
+    # - WOLF
+    # - CAT
+    # - HORSE
+    # - DONKEY
+    # - MULE
+    # - LLAMA
+    # - FOX
+    # - BEE
+    # - GOAT
+    # - AXOLOTL
+    # - FROG
+    # - CAMEL
+    # - SNIFFER
+    # - ARMADILLO
+    # - TURTLE
+    # - PANDA
+    # - RABBIT
+    # - HOGLIN
+    # - STRIDER

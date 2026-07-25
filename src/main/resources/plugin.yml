@@ -1,0 +1,28 @@
+name: RexFastBreeder
+version: '${project.version}'
+main: cc.rexsystems.rexfastbreeder.RexFastBreeder
+api-version: '1.17'
+folia-supported: false
+authors: [RexSystems]
+description: Configurable animal breeding cooldown for Minecraft servers
+website: https://rexsystems.cc
+
+commands:
+  rexfastbreeder:
+    description: Main command for RexFastBreeder
+    usage: "/%command% <reload|info|help>"
+    aliases: [rfb, rexbreeder]
+
+permissions:
+  rexfastbreeder.reload:
+    description: Allows reloading the plugin configuration
+    default: op
+  rexfastbreeder.info:
+    description: Allows viewing plugin information
+    default: op
+  rexfastbreeder.help:
+    description: Allows viewing the help message
+    default: op
+  rexfastbreeder.fastbreed:
+    description: Required when settings.require-permission is enabled
+    default: true
