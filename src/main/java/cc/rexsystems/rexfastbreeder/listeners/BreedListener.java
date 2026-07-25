@@ -2,6 +2,7 @@ package cc.rexsystems.rexfastbreeder.listeners;
 
 import cc.rexsystems.rexfastbreeder.RexFastBreeder;
 import cc.rexsystems.rexfastbreeder.config.ConfigManager;
+import cc.rexsystems.rexfastbreeder.utils.SchedulerUtils;
 import org.bukkit.entity.Animals;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.LivingEntity;
@@ -72,7 +73,7 @@ public final class BreedListener implements Listener {
             return;
         }
 
-        plugin.getServer().getScheduler().runTask(plugin, () -> {
+        SchedulerUtils.runForEntity(plugin, animal, () -> {
             if (!animal.isValid() || animal.isDead() || !animal.isAdult()) {
                 return;
             }
