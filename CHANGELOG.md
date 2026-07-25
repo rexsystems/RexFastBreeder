@@ -17,3 +17,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `/rexfastbreeder` (`/rfb`) reload, info, and help
 - Folia support via entity scheduler
 - bStats metrics (32886)
+- GNU Affero General Public License v3.0

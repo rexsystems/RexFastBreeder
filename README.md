@@ -5,7 +5,7 @@ Skip the long wait between animal breeds. Set a custom breeding cooldown, or rem
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.17+-green.svg)
 ![Java](https://img.shields.io/badge/Java-21-orange.svg)
 ![Platform](https://img.shields.io/badge/Paper%20%2F%20Spigot-supported-blue.svg)
-![License](https://img.shields.io/badge/License-MIT-blue.svg)
+![License](https://img.shields.io/badge/License-AGPL%20v3.0-blue.svg)
 
 ---
 
@@ -175,6 +175,12 @@ Yes. Cooldown updates run on each animal's entity scheduler.
 ## Statistics
 
 ![bStats](https://bstats.org/signatures/bukkit/RexFastBreeder.svg)
+
+---
+
+## License
+
+RexFastBreeder is licensed under the **GNU Affero General Public License v3.0**. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 ---
 
