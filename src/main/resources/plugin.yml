@@ -2,7 +2,7 @@ name: RexFastBreeder
 version: '${project.version}'
 main: cc.rexsystems.rexfastbreeder.RexFastBreeder
 api-version: '1.17'
-folia-supported: false
+folia-supported: true
 authors: [RexSystems]
 description: Configurable animal breeding cooldown for Minecraft servers
 website: https://rexsystems.cc

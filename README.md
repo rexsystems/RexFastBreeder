@@ -34,6 +34,7 @@ Works with cows, sheep, pigs, chickens, wolves, horses, bees, and other breedabl
 - **Permission mode** - optional VIP / donor-only faster breeding
 - **Player-caused only** - only apply when a player fed the animals
 - **Hot reload** - `/rfb reload` without restarting
+- **Folia support** - region-safe entity scheduling
 - **RexSystems-style config** - clear comments, hex colors in messages
 
 ---
@@ -41,7 +42,7 @@ Works with cows, sheep, pigs, chickens, wolves, horses, bees, and other breedabl
 ## Requirements
 
 - **Java 21+**
-- **Paper or Spigot** (Minecraft **1.17+**, including modern versions like **26.2**)
+- **Paper, Spigot, or Folia** (Minecraft **1.17+**, including modern versions like **26.2**)
 
 No other plugins required.
 
@@ -159,7 +160,7 @@ Only if you set cooldown to `0` on a big farm server. Use a higher value, world 
 Yes. The breeding API is the same. Drop the jar in and go.
 
 **Folia?**  
-Not marked as Folia-supported yet (uses the standard Bukkit scheduler).
+Yes. Cooldown updates run on each animal's entity scheduler.
 
 ---
 
