@@ -5,7 +5,7 @@ api-version: '1.17'
 folia-supported: true
 authors: [RexSystems]
 description: Configurable animal breeding cooldown for Minecraft servers
-website: https://rexsystems.cc
+website: https://rexsystems.me
 
 commands:
   rexfastbreeder:

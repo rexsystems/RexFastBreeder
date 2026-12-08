@@ -75,7 +75,7 @@ public final class RexFastBreederCommand implements CommandExecutor, TabComplete
         sender.sendMessage("");
         sender.sendMessage("  §7Version: §f" + plugin.getDescription().getVersion());
         sender.sendMessage("  §7Author: §fRexSystems");
-        sender.sendMessage("  §7Website: §fhttps://rexsystems.cc");
+        sender.sendMessage("  §7Website: §fhttps://rexsystems.me");
         sender.sendMessage("");
         sender.sendMessage("  §7Enabled: §f" + configManager.isEnabled());
         sender.sendMessage("  §7Breed cooldown: §e" + configManager.getCooldownSeconds() + "s"

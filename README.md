@@ -166,7 +166,7 @@ Yes. Cooldown updates run on each animal's entity scheduler.
 
 ## Support
 
-- **Website:** [rexsystems.cc](https://rexsystems.cc)
+- **Website:** [rexsystems.me](https://rexsystems.me)
 - **Issues / ideas:** open a report on the project page where you downloaded this
 - **bStats:** [RexFastBreeder](https://bstats.org/plugin/bukkit/RexFastBreeder/32886)
 
