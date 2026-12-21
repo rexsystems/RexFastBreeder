@@ -4,9 +4,11 @@ import cc.rexsystems.rexfastbreeder.RexFastBreeder;
 import cc.rexsystems.rexfastbreeder.config.ConfigManager;
 import cc.rexsystems.rexfastbreeder.utils.SchedulerUtils;
 import org.bukkit.entity.Animals;
+import org.bukkit.entity.Breedable;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.LivingEntity;
 import org.bukkit.entity.Player;
+import org.bukkit.entity.Villager;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.EventPriority;
 import org.bukkit.event.Listener;
@@ -38,7 +40,7 @@ public final class BreedListener implements Listener {
         LivingEntity mother = event.getMother();
         LivingEntity father = event.getFather();
 
-        if (!isAllowedAnimal(mother, config) && !isAllowedAnimal(father, config)) {
+        if (!isAllowed(mother, config) && !isAllowed(father, config)) {
             return;
         }
 
@@ -56,29 +58,32 @@ public final class BreedListener implements Listener {
 
         int cooldownTicks = config.getCooldownTicks();
 
-        if (isAllowedAnimal(mother, config)) {
+        if (isAllowed(mother, config)) {
             applyCooldown(mother, cooldownTicks);
         }
-        if (isAllowedAnimal(father, config)) {
+        if (isAllowed(father, config)) {
             applyCooldown(father, cooldownTicks);
         }
     }
 
-    private boolean isAllowedAnimal(LivingEntity entity, ConfigManager config) {
+    private boolean isAllowed(LivingEntity entity, ConfigManager config) {
+        if (entity instanceof Villager) {
+            return config.isVillagersEnabled();
+        }
         return entity instanceof Animals && config.isAnimalAllowed(entity.getType());
     }
 
     private void applyCooldown(LivingEntity entity, int cooldownTicks) {
-        if (!(entity instanceof Animals animal)) {
+        if (!(entity instanceof Breedable breedable)) {
             return;
         }
 
-        SchedulerUtils.runForEntity(plugin, animal, () -> {
-            if (!animal.isValid() || animal.isDead() || !animal.isAdult()) {
+        SchedulerUtils.runForEntity(plugin, breedable, () -> {
+            if (!breedable.isValid() || breedable.isDead() || !breedable.isAdult()) {
                 return;
             }
-            animal.setAge(cooldownTicks);
-            animal.setBreed(cooldownTicks <= 0);
+            breedable.setAge(cooldownTicks);
+            breedable.setBreed(cooldownTicks <= 0);
         });
     }
 }

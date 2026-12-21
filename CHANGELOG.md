@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Villager support: the breeding cooldown now also applies to villagers, toggled with `villagers.enabled` (default `true`)
+
 ## [1.0.0] - 2026-07-25
 
 ### Added

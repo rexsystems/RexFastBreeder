@@ -56,6 +56,16 @@ worlds:
     # - world_the_end
 
 # ═══════════════════════════════════════════════════════════════════════════════
+#                                VILLAGERS
+# ═══════════════════════════════════════════════════════════════════════════════
+
+villagers:
+  # If true, the breeding cooldown above also applies to villagers.
+  # World, player-caused-only and permission settings still apply.
+  # Villagers still need food (bread, carrots, potatoes, beetroots) to breed again.
+  enabled: true
+
+# ═══════════════════════════════════════════════════════════════════════════════
 #                             ANIMAL FILTER
 # ═══════════════════════════════════════════════════════════════════════════════
 

@@ -27,6 +27,7 @@ public final class ConfigManager {
     private final Set<String> worldList = new HashSet<>();
     private FilterMode animalMode;
     private final Set<EntityType> animalList = new HashSet<>();
+    private boolean villagersEnabled;
 
     public ConfigManager(RexFastBreeder plugin) {
         this.plugin = plugin;
@@ -70,6 +71,8 @@ public final class ConfigManager {
                 plugin.getLogger().warning("Unknown animal type in config: " + raw);
             }
         }
+
+        villagersEnabled = config.getBoolean("villagers.enabled", true);
     }
 
     public String getPrefix() {
@@ -128,6 +131,10 @@ public final class ConfigManager {
             case WHITELIST -> animalList.contains(type);
             case BLACKLIST -> !animalList.contains(type);
         };
+    }
+
+    public boolean isVillagersEnabled() {
+        return villagersEnabled;
     }
 
     public enum FilterMode {
