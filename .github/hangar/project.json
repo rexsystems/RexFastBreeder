@@ -1,0 +1,26 @@
+{
+  "name": "RexFastBreeder",
+  "repo": "rexsystems/RexFastBreeder",
+  "description": "Configurable animal breeding cooldown for Minecraft servers",
+  "category": "gameplay",
+  "keywords": [
+    "breeding",
+    "animals",
+    "cooldown",
+    "farm"
+  ],
+  "tags": [
+    "SUPPORTS_FOLIA"
+  ],
+  "files": [
+    {
+      "glob": "target/*.jar",
+      "platforms": [
+        "PAPER"
+      ]
+    }
+  ],
+  "min_versions": {
+    "PAPER": "1.17"
+  }
+}
